@@ -6,7 +6,7 @@ Picture of weather conditions (Undecided interval)
 Showing temperature
 Showing humidity
 History of weather data
-Possibility of connecting several sensors
+Possibility of connecting several sensors.
 The solution should be web-based
 Easy to use and set-up
 
