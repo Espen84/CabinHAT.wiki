@@ -44,7 +44,7 @@ Without the URL refresh, the browser would simply cache the image, and even when
 
 ## March
 
-The group managed to get Node-RED connected to Cloudant database, which is a cloud based, NoSQL database service providede by IBM. This was done by installing the [Cloudant](https://www.npmjs.com/package/node-red-node-cf-cloudant) package for Node-RED, and then configuring the flow with the correct credenstials from the IBM Cloudant account. 
+The group managed to get Node-RED connected to Cloudant database, which is a cloud based, NoSQL database service provided by IBM. This was done by installing the [Cloudant](https://www.npmjs.com/package/node-red-node-cf-cloudant) package for Node-RED, and then configuring the flow with the correct credenstials from the IBM Cloudant account. 
 
 ![alt text][Cloudant Flow]
 
@@ -76,3 +76,6 @@ Some testing was done to se if insterting data in the database worked as intende
 [Cloudant test]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/CloudantTest.PNG "Cloudant test"
 
 ## April
+
+The group had now come to the realization that we felt locked in terms of what we could do with the Node-RED Dashboard.
+We found that it was difficult or impossible to customize the dashboard layout. The group therefore decided to discard the Node-RED implementation, and wrather develop a system with a dashboard ourselves.
