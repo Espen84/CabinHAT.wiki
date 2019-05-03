@@ -32,7 +32,7 @@ The signal triggers the command node.
 
 The command node gets a signal and executes the command. The command in this node is for using the 
 Raspberry Pi's connected webcamera to take a screenshot and save it as picture.jpg under home/pi/httpstatic.
-<h4>Picture url refresher</h4>
+<h4>Picture URL refresher</h4>
 The picture URL refresher has two nodes:
 
 The timestamp node sends a timestamp to the template node every 10 seconds.
