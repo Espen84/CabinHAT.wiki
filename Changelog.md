@@ -8,8 +8,6 @@ The group developed a working protoype using [Node-RED](https://nodered.org/), i
 
 This is what the Node-RED Dashboard looked like.
 ![alt text][NodeRedProto]
-
-This is what the Node-RED Dashboard looked like.
 [NodeRedProto]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Front.png "Node-RED prototype 1"
 
 For the prototype, the flow in Node-RED looked like this.
@@ -20,7 +18,7 @@ For the prototype, the flow in Node-RED looked like this.
 
 Here is a simple explanation of how the different nodes in the flow cooperate. 
 
-<h3>Gauges</h3>
+<p>Gauges</p>
 Pretty simple, Sense HAT node gathers data from the raspberry pi's sense hat and sends several variables
 The gauges pick up on certain variables to display Temperature, Humidity and Air Pressure
 Command repeater
