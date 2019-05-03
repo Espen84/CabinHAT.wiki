@@ -40,6 +40,4 @@ Some testing was done to se if insterting data in the database worked as intende
 
 [Cloudant test]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/CloudantTest.PNG "Cloudant test"
 
-One of the problems we encuntered during developement of the prototype was that 
-
 ## April
