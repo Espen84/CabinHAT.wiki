@@ -21,22 +21,25 @@ For the prototype, the flow in Node-RED looked like this.
 Here is a simple explanation of how the different nodes in the flow cooperate. 
 
 <h4>Gauges</h4>
-Pretty simple, Sense HAT node gathers data from the raspberry pi's sense hat and sends several variables
-The gauges pick up on certain variables to display Temperature, Humidity and Air Pressure.
+The Sense HAT node gathers data from the Raspberry Pi's Sense Hat and sends several variables.
+The gauges pick up on certain variables to display temperature, humidity and air pressure.
+
 <h4>Command repeater</h4>
-These two nodes do the following:
+These two nodes do the following:<br>
 
-The repeater sends a signal every 10 seconds (does not matter what signal) the signal triggers the command node
+The repeater sends a signal every 10 seconds (does not matter what signal).
+The signal triggers the command node.
 
-The command node gets a signal and executes the command, the command in this node is for using the pi's connected webcamera to take a screenshot and save it as picture.jpg under home/pi/httpstatic
-Picture url refresher
-The picture URL refresher has two nodes,
+The command node gets a signal and executes the command. The command in this node is for using the 
+Raspberry Pi's connected webcamera to take a screenshot and save it as picture.jpg under home/pi/httpstatic.
+<h4>Picture url refresher</h4>
+The picture URL refresher has two nodes:
 
-The timestamp node sends a timestamp to the template node every 10 seconds
+The timestamp node sends a timestamp to the template node every 10 seconds.
 
-The template node is displaying an image with a source of /picture.jpg?{{msg.payload}} This refers to the picture.jpg stored under /home/pi/httpstatic and the {{msg.payload}} takes the timestamp from the timestamp node and puts it in the source url AFTER the questionmark.
+The template node is displaying an image with a source of /picture.jpg?{{msg.payload}}. This refers to the picture.jpg stored under /home/pi/httpstatic, and the {{msg.payload}} takes the timestamp from the timestamp node and puts it in the source URL AFTER the questionmark.
 
-Without the URL refresh the browser would simply cache the image, and even when asked to refresh it would see that the source of the image is the same, and thus not refresh the image. (unless the entire page is loaded again by MANUALLY refreshing)
+Without the URL refresh, the browser would simply cache the image, and even when asked to refresh, it would see that the source of the image is the same, and thus not refresh the image. (unless the entire page is loaded again by manual refreshing).
 
 
 ## March
