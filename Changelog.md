@@ -10,6 +10,12 @@ For February, the group developed a working protoype using [Node-RED](https://no
 
 [NodeRedProto]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Front.png "Node-RED prototype 1"
 
+For the prototype, the flow in Node-Red looked like this.
+
+![alt text][Node red flow chart]
+
+[Node red flow chart]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20flow.png "Node red flow chart"
+
 
 ## March
 
