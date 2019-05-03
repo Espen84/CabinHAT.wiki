@@ -36,7 +36,9 @@ After some troubleshooting, we discovered that the host and the username had to 
 
 Some testing was done to se if insterting data in the database worked as intended, and so it did. 
 
----BILDE---
+![alt text][Cloudant test]
+
+[Cloudant test]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/CloudantTest.PNG "Cloudant test"
 
 One of the problems we encuntered during developement of the prototype was that 
 
