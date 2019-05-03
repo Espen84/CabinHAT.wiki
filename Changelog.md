@@ -1,7 +1,7 @@
 # Changelog
 
 ## January
-
+The group used this month to decide what project to develop. 
 ## February
 
 For February, the group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
