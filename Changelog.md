@@ -34,9 +34,9 @@ After a couple of attempts with different variables it became obvious that the g
 
 After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not specify. 
 
-![alt text][Failed connection]
+![alt text][Node credentials]
 
-[Failed connection]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/failed%20conn.PNG "Failed connection"
+[Node credentials]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20credentials.PNG "Node credentials"
 
 Some testing was done to se if insterting data in the database worked as intended, and so it did. 
 
