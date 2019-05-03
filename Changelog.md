@@ -15,12 +15,25 @@ For February, the group developed a working protoype using [Node-RED](https://no
 
 For March the group managed to get Node-RED connected to Cloudant database, which is a cloud based, nosql databas service providede by IBM. This was done by installing the [Cloudant](https://www.npmjs.com/package/node-red-node-cf-cloudant) package for Node-RED, and then configuring the flow with the correct credenstials from the IBM Cloudant account. 
 
+
 ---BILDE----
+
+One of the problems we encountered during development of the prototype was that the credentials for the Cloudant were not accepted. Resulting in a non- functional connection to the IBM Cloudant database. 
+
+---BILDE---
+
+After a couple of attempts with different variables it became obvious that the guide for the Cloudnat connection on Node-red was not working as we had intended. In the guides the credentials asked for both the host, and the username. 
+
+---BILDE---
+
+After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not make clear. 
+
+---BILDE---
 
 Some testing was done to se if insterting data in the database worked as intended, and so it did. 
 
 ---BILDE---
 
-
+One of the problems we encuntered during developement of the prototype was that 
 
 ## April
