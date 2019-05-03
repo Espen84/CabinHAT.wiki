@@ -6,6 +6,7 @@ The group used this month to decide what project to develop.
 
 The group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
 
+This is what the Node-RED Dashboard looked like.
 ![alt text][NodeRedProto]
 
 This is what the Node-RED Dashboard looked like.
@@ -19,7 +20,7 @@ For the prototype, the flow in Node-RED looked like this.
 
 Here is a simple explanation of how the different nodes in the flow cooperate. 
 
-<h1>Gauges</h1>
+<h3>Gauges</h3>
 Pretty simple, Sense HAT node gathers data from the raspberry pi's sense hat and sends several variables
 The gauges pick up on certain variables to display Temperature, Humidity and Air Pressure
 Command repeater
