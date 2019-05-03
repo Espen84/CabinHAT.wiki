@@ -24,7 +24,9 @@ One of the problems we encountered during development of the prototype was that 
 
 After a couple of attempts with different variables it became obvious that the guide for the Cloudnat connection on Node-red was not working as we had intended. In the guides the credentials asked for both the host, and the username. 
 
----BILDE---
+![alt text][Node credentials]
+
+[Node credentials]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/username.png "Node-RED Cloudant credentials"
 
 After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not make clear. 
 
