@@ -81,4 +81,4 @@ By now the group had now come to the realization that we felt locked in terms of
 We found that it was difficult or impossible to customize the dashboard layout. The group therefore decided to discard the Node-RED implementation, and wrather develop an application with a web-dashboard ourselves. This would gives us more freedom to tailor the system for our requirements, to choose how to dashboard would look, and how the system would function and operate. 
 
 <h4>Technologies</h4><br>
-We now moved away from Node-RED over to [Flask](http://flask.pocoo.org "Flask Homepage") , which is a Python-based web framework.
+We moved away from Node-RED over to [Flask](http://flask.pocoo.org "Flask Homepage") , which is a Python-based web framework. We also decided to use [SQLite](https://www.sqlite.org/index.html) as our database solution. SQLite is a lightweight relational database, which was easy to implement with Flask.
