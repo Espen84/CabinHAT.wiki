@@ -78,4 +78,4 @@ Some testing was done to se if insterting data in the database worked as intende
 ## April
 
 The group had now come to the realization that we felt locked in terms of what we could do with the Node-RED Dashboard.
-We found that it was difficult or impossible to customize the dashboard layout. The group therefore decided to discard the Node-RED implementation, and wrather develop an application with a web-dashboard ourselves.
+We found that it was difficult or impossible to customize the dashboard layout. The group therefore decided to discard the Node-RED implementation, and wrather develop an application with a web-dashboard ourselves. This would gives us more freedom to tailor the system for our requirements, to choose how to dashboard would look, and how the system would function and operate. 
