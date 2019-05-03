@@ -22,7 +22,9 @@ For March the group managed to get Node-RED connected to Cloudant database, whic
 
 One of the problems we encountered during development of the prototype was that the credentials for the Cloudant were not accepted. Resulting in a non- functional connection to the IBM Cloudant database. 
 
----BILDE---
+![alt text][NodeRedProto]
+
+[NodeRedProto]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Front.png "Node-RED prototype 1"
 
 After a couple of attempts with different variables it became obvious that the guide for the Cloudnat connection on Node-red was not working as we had intended. In the guides the credentials asked for both the host, and the username. 
 
@@ -32,9 +34,9 @@ After a couple of attempts with different variables it became obvious that the g
 
 After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not specify. 
 
-![alt text][Node credentials2]
+![alt text][Failed connection]
 
-[Node credentials2]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20credentials.PNG "Node-RED Cloudant credentials2"
+[Failed connection]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/failed%20conn.PNG "Failed connection"
 
 Some testing was done to se if insterting data in the database worked as intended, and so it did. 
 
