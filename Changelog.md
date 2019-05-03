@@ -28,9 +28,11 @@ After a couple of attempts with different variables it became obvious that the g
 
 [Node credentials]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/username.png "Node-RED Cloudant credentials"
 
-After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not make clear. 
+After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not specify. 
 
----BILDE---
+![alt text][Node credentials2]
+
+[Node credentials2]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20credentials.PNG "Node-RED Cloudant credentials2"
 
 Some testing was done to se if insterting data in the database worked as intended, and so it did. 
 
