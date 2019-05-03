@@ -16,6 +16,26 @@ For the prototype, the flow in Node-Red looked like this.
 
 [Node red flow chart]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20flow.png "Node red flow chart"
 
+Here is a simple explanation of how the different nodes in the flow cooperate. 
+
+Gauges
+Pretty simple, Sense HAT node gathers data from the raspberry pi's sense hat and sends several variables
+The gauges pick up on certain variables to display Temperature, Humidity and Air Pressure
+Command repeater
+These two nodes do the following:
+
+The repeater sends a signal every 10 seconds (does not matter what signal) the signal triggers the command node
+
+The command node gets a signal and executes the command, the command in this node is for using the pi's connected webcamera to take a screenshot and save it as picture.jpg under home/pi/httpstatic
+Picture url refresher
+The picture URL refresher has two nodes,
+
+The timestamp node sends a timestamp to the template node every 10 seconds
+
+The template node is displaying an image with a source of /picture.jpg?{{msg.payload}} This refers to the picture.jpg stored under /home/pi/httpstatic and the {{msg.payload}} takes the timestamp from the timestamp node and puts it in the source url AFTER the questionmark.
+
+Without the URL refresh the browser would simply cache the image, and even when asked to refresh it would see that the source of the image is the same, and thus not refresh the image. (unless the entire page is loaded again by MANUALLY refreshing)
+
 
 ## March
 
