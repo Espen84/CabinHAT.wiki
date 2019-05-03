@@ -15,8 +15,10 @@ For February, the group developed a working protoype using [Node-RED](https://no
 
 For March the group managed to get Node-RED connected to Cloudant database, which is a cloud based, nosql databas service providede by IBM. This was done by installing the [Cloudant](https://www.npmjs.com/package/node-red-node-cf-cloudant) package for Node-RED, and then configuring the flow with the correct credenstials from the IBM Cloudant account. 
 
+![alt text][Cloudant Flow]
 
----BILDE----
+[Cloudant Flow]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/cloudant%20flow.PNG "Cloudant Flow"
+
 
 One of the problems we encountered during development of the prototype was that the credentials for the Cloudant were not accepted. Resulting in a non- functional connection to the IBM Cloudant database. 
 
