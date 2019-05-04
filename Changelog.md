@@ -14,7 +14,7 @@ The solution should be web-based
 Easy to use and set-up
 
 #### User Stories:
-1 In order to know whether I need to adjust the heating, as a cabin owner I want a solution that helps me make a decision. 
+<strong>1</strong> In order to know whether I need to adjust the heating, as a cabin owner I want a solution that helps me make a decision. 
 
 2 As a cabin owner, I would like to see the humidity inside the cabin, so that I can perform maintenance when it is needed, and adjust ventilation.
 
@@ -28,10 +28,15 @@ Easy to use and set-up
 
 #### Prioritization:
 Must have:
+
 1-4
+
 Should have:
+
 6
+
 Could have:
+
 5
 
 
