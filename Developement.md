@@ -1,5 +1,9 @@
 # Development
 
+### This page contains the entire development process in details.
+
+<hr>
+
 ## January
 The group used this month to decide what project to develop, and to plan how the project would be executed. As product owners, we had to find out what we wanted to system to contain and define requirements from this.
 We created User Stories from the requirements, which we again prioritized according to the [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method).
@@ -42,6 +46,8 @@ Could have:
 #### Technologies
 The group used this month to find out which technologies we wanted to include in the system. After some research and consulting, we found that [Node-RED](https://nodered.org/) looked promising and we belived it could be a good fit for our project. We thought this because it was well documented, and the operations of extracting, storing and displaying data seemed pretty straight forward by connecting different nodes in the flows. For storing the data the group looked into different cloud solutions such as [Digital Ocean](https://www.digitalocean.com/products/managed-databases/) and [IBM Cloud](https://www.ibm.com/cloud/). We found that [MySQL](https://www.mysql.com/) would be the best fit, as it was an open source relational database that we were all familiar with.
 
+<hr> 
+
 ## February
 
 The group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
@@ -81,6 +87,7 @@ The template node is displaying an image with a source of /picture.jpg?{{msg.pay
 
 Without the URL refresh, the browser would simply cache the image, and even when asked to refresh, it would see that the source of the image is the same, and thus not refresh the image. (unless the entire page is loaded again by manual refreshing).
 
+<hr>
 
 ## March
 
@@ -114,6 +121,8 @@ Some testing was done to se if insterting data in the database worked as intende
 ![alt text][Cloudant test]
 
 [Cloudant test]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/CloudantTest.PNG "Cloudant test"
+
+<hr>
 
 ## April
 
