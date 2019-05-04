@@ -1,6 +1,8 @@
 # Changelog
+The changelog will contain bulletpoints of changes month by month.
 
 ## January
+<hr>
 
 #### Product owner requirements
 Picture of weather conditions (Undecided interval)
@@ -38,6 +40,7 @@ Could have:
 5
 
 ## February
+<hr>
 
 The group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
 
