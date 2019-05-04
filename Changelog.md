@@ -4,7 +4,7 @@
 The group used this month to decide what project to develop, and to plan how the project would be executed. As product owners, we had to find out what we wanted to system to contain and define requirements from this.
 We created User Stories from the requirements, which we again prioritized according to the [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method).
 
-#### Product owner requirements:
+#### Product owner requirements
 Picture of weather conditions (Undecided interval)
 Showing temperature
 Showing humidity
@@ -13,7 +13,7 @@ Possibility of connecting several sensors
 The solution should be web-based 
 Easy to use and set-up
 
-#### User Stories:
+#### User Stories
 1 In order to know whether I need to adjust the heating, as a cabin owner I want a solution that helps me make a decision. 
 
 2 As a cabin owner, I would like to see the humidity inside the cabin, so that I can perform maintenance when it is needed, and adjust ventilation.
@@ -26,7 +26,7 @@ Easy to use and set-up
 
 6 As a cabin owner, I would like to see the weather data for the previous week, in order to get an impression of the general status of my cabin for this period.
 
-#### Prioritization:
+#### Prioritization
 Must have:
 
 1-4
@@ -39,7 +39,7 @@ Could have:
 
 5
 
-#### Technologies:
+#### Technologies
 The group used this month to find out which technologies we wanted to include in the system. After some research and consulting, we found that [Node-RED](https://nodered.org/) looked promising and we belived it could be a good fit for our project. We thought this because it was well documented, and the operations of extracting, storing and displaying data seemed pretty straight forward by connecting different nodes in the flows. For storing the data the group looked into different cloud solutions such as [Digital Ocean](https://www.digitalocean.com/products/managed-databases/) and [IBM Cloud](https://www.ibm.com/cloud/). We found that [MySQL](https://www.mysql.com/) would be the best fit, as it was an open source relational database that we were all familiar with.
 
 ## February
