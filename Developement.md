@@ -1,6 +1,6 @@
 # Development
 
-### This page contains the entire development process in details.
+### This page contains the entire development process in more details.
 
 <hr>
 
