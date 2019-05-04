@@ -1,8 +1,9 @@
 # Changelog
 The changelog will contain bulletpoints of changes month by month.
 
-## January
 <hr>
+## January
+
 
 #### Product owner requirements
 Picture of weather conditions (Undecided interval)
@@ -38,9 +39,9 @@ Should have:
 Could have:
 
 5
-
-## February
 <hr>
+## February
+
 
 The group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
 
@@ -79,7 +80,7 @@ The template node is displaying an image with a source of /picture.jpg?{{msg.pay
 
 Without the URL refresh, the browser would simply cache the image, and even when asked to refresh, it would see that the source of the image is the same, and thus not refresh the image. (unless the entire page is loaded again by manual refreshing).
 
-
+<hr>
 ## March
 
 The group managed to get Node-RED connected to Cloudant database, which is a cloud based, NoSQL database service provided by IBM. This was done by installing the [Cloudant](https://www.npmjs.com/package/node-red-node-cf-cloudant) package for Node-RED, and then configuring the flow with the correct credenstials from the IBM Cloudant account. 
@@ -112,7 +113,7 @@ Some testing was done to se if insterting data in the database worked as intende
 ![alt text][Cloudant test]
 
 [Cloudant test]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/CloudantTest.PNG "Cloudant test"
-
+<hr>
 ## April
 
 By now the group had now come to the realization that we felt locked in terms of what we could do with the Node-RED Dashboard.
