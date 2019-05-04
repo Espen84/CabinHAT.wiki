@@ -5,16 +5,16 @@ The group used this month to decide what project to develop, and to plan how the
 We created User Stories from the requirements, which we again prioritized according to the MoSCoW-model.
 
 #### Product owner requirements:
-`Picture of weather conditions (Undecided interval)
+Picture of weather conditions (Undecided interval)
 Showing temperature
 Showing humidity
 History of weather data
 Possibility of connecting several sensors 
 The solution should be web-based 
-Easy to use and set-up`
+Easy to use and set-up
 
 #### User Stories:
-`1 In order to know whether I need to adjust the heating, as a cabin owner I want a solution that helps me make a decision. 
+1 In order to know whether I need to adjust the heating, as a cabin owner I want a solution that helps me make a decision. 
 
 2 As a cabin owner, I would like to see the humidity inside the cabin, so that I can perform maintenance when it is needed, and adjust ventilation.
 
@@ -24,10 +24,10 @@ Easy to use and set-up`
 
 5 As a cabin owner, I want to be able to add several sensor units, in order to have overview of more rooms.
 
-6 As a cabin owner, I would like to see the weather data for the previous week, in order to get an impression of the general status of my cabin for this period.`
+6 As a cabin owner, I would like to see the weather data for the previous week, in order to get an impression of the general status of my cabin for this period.
 
 #### Prioritization:
-`Must have:
+Must have:
 
 1-4
 
@@ -37,7 +37,7 @@ Should have:
 
 Could have:
 
-5`
+5
 
 #### Technologies:
 We also used this month to find out which technologies we wanted to use. 
