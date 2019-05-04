@@ -40,7 +40,7 @@ Could have:
 5
 
 #### Technologies:
-The group also used this month to find out which technologies we wanted to include in the system. After some research and consulting, we found that Node-RED looked promising and we belived it could be a good fit for our project. We thought this because it was well documented, and the operations of extracting, storing and displaying data seemed pretty straight forward by connecting different nodes in the flows. For storing the data the group looked into different cloud solutions such as Digital Ocean, IBM Cloudant. We found that MySQL would be the best fit, as it was an open source relational database that we were all familiar with.
+The group used this month to find out which technologies we wanted to include in the system. After some research and consulting, we found that [Node-RED](https://nodered.org/) looked promising and we belived it could be a good fit for our project. We thought this because it was well documented, and the operations of extracting, storing and displaying data seemed pretty straight forward by connecting different nodes in the flows. For storing the data the group looked into different cloud solutions such as [Digital Ocean](https://www.digitalocean.com/products/managed-databases/) and [IBM Cloud](https://www.ibm.com/cloud/). We found that [MySQL](https://www.mysql.com/) would be the best fit, as it was an open source relational database that we were all familiar with.
 
 ## February
 
