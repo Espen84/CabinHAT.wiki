@@ -2,7 +2,7 @@
 
 ## January
 The group used this month to decide what project to develop, and to plan how the project would be executed. As product owners, we had to find out what we wanted to system to contain and define requirements from this.
-We created User Stories from the requirements, which we again prioritized according to the MoSCoW-model.
+We created User Stories from the requirements, which we again prioritized according to the [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method).
 
 #### Product owner requirements:
 Picture of weather conditions (Undecided interval)
