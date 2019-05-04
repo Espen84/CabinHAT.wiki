@@ -39,7 +39,7 @@ Could have:
 
 5
 
-####Technologies:
+#### Technologies:
 We also used this month to find out which technologies we wanted to use. 
 
 ## February
