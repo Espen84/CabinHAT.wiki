@@ -61,7 +61,7 @@ For the prototype, the flow in Node-RED looked like this.
 Here is a simple explanation of how the different nodes in the flow cooperate. 
 
 <h4>Gauges</h4>
-The Sense HAT node gathers data from the Raspberry Pi's Sense Hat and sends several variables.
+The Sense HAT node gathers data from the [Raspberry Pi's Sense Hat](https://www.raspberrypi.org/products/sense-hat/) and sends several variables.
 The gauges pick up on certain variables to display temperature, humidity and air pressure.
 
 <h4>Command repeater</h4>
@@ -71,7 +71,7 @@ The repeater sends a signal every 10 seconds (does not matter what signal).
 The signal triggers the command node.
 
 The command node gets a signal and executes the command. The command in this node is for using the 
-Raspberry Pi's connected webcamera to take a screenshot and save it as picture.jpg under home/pi/httpstatic.
+[Raspberry Pi's connected webcamera](https://www.raspberrypi.org/products/camera-module-v2/) to take a screenshot and save it as picture.jpg under home/pi/httpstatic.
 <h4>Picture URL refresher</h4>
 The picture URL refresher has two nodes:
 
@@ -122,5 +122,5 @@ We found that it was difficult or impossible to customize the dashboard layout. 
 
 #### Technologies<br>
 We moved away from Node-RED to [Flask](http://flask.pocoo.org)
- , which is a Python-based web framework. We also decided to use [SQLite](https://www.sqlite.org/index.html) 
+ , which is a [Python-based](https://www.python.org/) web framework. We also decided to use [SQLite](https://www.sqlite.org/index.html) 
 as our database solution. SQLite is a lightweight relational database, which was easy to implement with Flask.
