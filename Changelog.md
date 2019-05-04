@@ -70,16 +70,6 @@ Connecting to Cloudant.
 
 [Cloudant Flow]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/cloudant%20flow.PNG "Cloudant Flow"
 
-
-
-
-
-After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not specify. 
-
-![alt text][Node credentials2]
-
-[Node credentials2]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20credentials.PNG "Node credentials2"
-
 Some testing was done to se if insterting data in the database worked as intended, which it did. 
 
 ![alt text][Cloudant test]
