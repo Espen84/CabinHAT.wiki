@@ -1,7 +1,7 @@
 # Changelog
 
 ## January
-The group used this month to decide what project to develop, and to plan how the project would be executed.\n
+The group used this month to decide what project to develop, and to plan how the project would be executed. \n
 As product owners, we had to find out what we wanted to system to contain and define requirements from this.
 We created User Stories from the requirements.
 ## February
