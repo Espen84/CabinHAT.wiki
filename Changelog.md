@@ -60,51 +60,19 @@ For the prototype, the flow in Node-RED looked like this.
 
 [Node red flow chart]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20flow.png "Node red flow chart"
 
-Here is a simple explanation of how the different nodes in the flow cooperate. 
-
-<h4>Gauges</h4>
-The Sense HAT node gathers data from the [Raspberry Pi's Sense Hat](https://www.raspberrypi.org/products/sense-hat/) and sends several variables.
-The gauges pick up on certain variables to display temperature, humidity and air pressure.
-
-<h4>Command repeater</h4>
-These two nodes do the following:<br>
-
-The repeater sends a signal every 10 seconds (does not matter what signal).
-The signal triggers the command node.
-
-The command node gets a signal and executes the command. The command in this node is for using the 
-[Raspberry Pi's connected webcamera](https://www.raspberrypi.org/products/camera-module-v2/) to take a screenshot and save it as picture.jpg under home/pi/httpstatic.
-<h4>Picture URL refresher</h4>
-The picture URL refresher has two nodes:
-
-The timestamp node sends a timestamp to the template node every 10 seconds.
-
-The template node is displaying an image with a source of /picture.jpg?{{msg.payload}}. This refers to the picture.jpg stored under /home/pi/httpstatic, and the {{msg.payload}} takes the timestamp from the timestamp node and puts it in the source URL AFTER the questionmark.
-
-Without the URL refresh, the browser would simply cache the image, and even when asked to refresh, it would see that the source of the image is the same, and thus not refresh the image. (unless the entire page is loaded again by manual refreshing).
-
 <hr>
 
 ## March
 
-The group managed to get Node-RED connected to Cloudant database, which is a cloud based, NoSQL database service provided by IBM. This was done by installing the [Cloudant](https://www.npmjs.com/package/node-red-node-cf-cloudant) package for Node-RED, and then configuring the flow with the correct credenstials from the IBM Cloudant account. 
+Connecting to Cloudant.
 
 ![alt text][Cloudant Flow]
 
 [Cloudant Flow]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/cloudant%20flow.PNG "Cloudant Flow"
 
 
-One of the problems we encountered during development of the prototype was that the credentials for Cloudant were not accepted. This resulted in a non-functional connection to the IBM Cloudant database. 
 
-![alt text][Failed connection]
 
-[Failed connection]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/failed%20conn.PNG "Failed connection"
-
-After a couple of attempts with different variables it became obvious that the guide for the Cloudnat connection on Node-RED was not working as intended. In the guides the credentials asked for both the host, and the username. 
-
-![alt text][Node credentials]
-
-[Node credentials]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/username.png "Node-RED Cloudant credentials"
 
 After some troubleshooting, we discovered that the host and the username had to be the same address. Something that the guides did not specify. 
 
@@ -117,6 +85,7 @@ Some testing was done to se if insterting data in the database worked as intende
 ![alt text][Cloudant test]
 
 [Cloudant test]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/CloudantTest.PNG "Cloudant test"
+
 <hr>
 
 ## April
