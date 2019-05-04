@@ -1,9 +1,10 @@
 # Changelog
 
 ## January
-The group used this month to decide what project to develop, and to plan how the project would be executed. \n
-As product owners, we had to find out what we wanted to system to contain and define requirements from this.
-We created User Stories from the requirements.
+The group used this month to decide what project to develop, and to plan how the project would be executed. As product owners, we had to find out what we wanted to system to contain and define requirements from this.
+We created User Stories from the requirements, which could again be made into tasks. 
+
+We also used this month to find out which technologies we wanted to use. 
 ## February
 
 The group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
