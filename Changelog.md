@@ -82,7 +82,9 @@ Some testing was done to se if insterting data in the database worked as intende
 
 The group have now moved over to the [Flask](http://flask.pocoo.org/) web framework, together with an [SQLite](https://www.sqlite.org/about.html) database.
 
-insert some pictures
+![alt text][Flask Dashboard]
+
+[Flask Dashboard]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Skjermbilde 2019-05-05 kl. 13.33.25.png "Flask Dashboard"
 
 <hr>
 
