@@ -127,7 +127,7 @@ Some testing was done to se if insterting data in the database worked as intende
 ## April
 
 By now the group had now come to the realization that we felt locked in terms of what we could do with the Node-RED Dashboard.
-We found that it was difficult or impossible to customize the dashboard layout. The group therefore decided to discard the Node-RED implementation, and wrather develop an application with a web-dashboard ourselves. This would gives us more freedom to tailor the system for our requirements, to choose how the dashboard would look, and how the system would function and operate.
+We found that it was difficult or impossible to customize the dashboard layout. The group therefore decided to discard the Node-RED implementation, and rather develop an application with a web-dashboard ourselves. This would gives us more freedom to tailor the system for our requirements, to choose how the dashboard would look, and how the system would function and operate.
 
 The group also started to plan a way that the project could easily be downloaded, set up, and deployed. We decided to look in to [Docker](https://www.docker.com/why-docker) as this seemed like a great tool for the task. With Docker we would be able to create an image of the system, which could be run as a container. This would spare the end user all the hastle of setting up the project. With that said, Python comes with a package installer called [pip](https://pip.pypa.io/en/stable/) which also makes it much easier to set up the project. After having looked in to both technologies, the group settled with the pip package installer. The reason for this was partly because 
 
