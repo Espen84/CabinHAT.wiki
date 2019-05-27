@@ -134,7 +134,9 @@ The group also started to plan a way that the project could easily be downloaded
 #### Technologies
 We moved away from Node-RED to [Flask](http://flask.pocoo.org)
  , which is a [Python-based](https://www.python.org/) web framework. We also decided to use [SQLite](https://www.sqlite.org/index.html) 
-as our database solution. SQLite is a lightweight relational database, which was easy to implement with Flask.
+as our database solution. SQLite is a lightweight relational database, which was easy to implement with Flask. For the frontend we decided to go with Bootstrap because it gives us a professional look while being easy to implement.
+
+Another reason for choosing a web framework within Python was because the APIs to both the camera and Sense HAT were written in Python. This made it easy to query the APIs within the Flask app. Naturally, the subprogram which records the sensor data is also written in Python. Read more about the architecture [here](https://github.com/Espen84/CabinHAT/blob/master/SYSARCH-CODE-REQUIREMENTS.md).
 
 <hr>
 
