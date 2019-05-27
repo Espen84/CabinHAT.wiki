@@ -80,7 +80,7 @@ Some testing was done to se if insterting data in the database worked as intende
 
 ## April
 
-The group have now moved over to the [Flask](http://flask.pocoo.org/) web framework, together with an [SQLite](https://www.sqlite.org/about.html) database.
+The group have now moved over to the [Flask](http://flask.pocoo.org/) web framework, together with an [SQLite](https://www.sqlite.org/about.html) database. CabinHAT now consists of three (four with frontend) main components: Flask backend, SQLite DB and a vanilla Python program for recording the sensor data to the database. Read more [here](https://github.com/Espen84/CabinHAT/blob/master/SYSARCH-CODE-REQUIREMENTS.md).
 
 ![alt text][Flask Dashboard]
 
