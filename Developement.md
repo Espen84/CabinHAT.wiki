@@ -144,7 +144,7 @@ Another reason for choosing a web framework within Python was because the APIs t
 
 The system is now more or less finished, so now the group has turned to documenting the project, and setting up the Github page properly. This includes writing the Wiki pages, setting up the installation guide, etc. This is what the final web dashboard looks like: 
 
-![alt text][Flask Dashboard]
+![alt text][Web Dashboard]
 
 [Web Dashboard]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Skjermbilde%202019-05-05%20kl.%2013.33.25.png "Web Dashboard"
 
