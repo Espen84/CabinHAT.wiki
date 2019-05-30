@@ -142,4 +142,4 @@ Another reason for choosing a web framework within Python was because the APIs t
 
 ## May
 
-The system is now more or less finished, so now the group has now turned to documenting the project, and setting up the Github page properly. This includes writing the Wiki pages, setting up the installation guide, etc.
+The system is now more or less finished, so now the group has turned to documenting the project, and setting up the Github page properly. This includes writing the Wiki pages, setting up the installation guide, etc.
