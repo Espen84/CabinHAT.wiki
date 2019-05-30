@@ -6,6 +6,7 @@
 
 ## January
 
+##The group decided to develop an indoor weatherstation, made to monitor the indorr climate of cabins.
 
 #### Product owner requirements
 Picture of weather conditions (Undecided interval)
