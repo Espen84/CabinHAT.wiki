@@ -138,6 +138,13 @@ as our database solution. SQLite is a lightweight relational database, which was
 
 Another reason for choosing a web framework within Python was because the APIs to both the camera and Sense HAT were written in Python. This made it easy to query the APIs within the Flask app. Naturally, the subprogram which records the sensor data is also written in Python. Read more about the architecture [here](https://github.com/Espen84/CabinHAT/blob/master/SYSARCH-CODE-REQUIREMENTS.md).
 
+In the dashboard, you can refresh the sensor data at your request. When you click the 'refresh data'-button, getJson() is called.
+
+![alt text](https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/code_example_getjson.png "jQuery call getJson()")
+
+The request to ```/json``` results in this route function to be called in the Flask app. This reads the sensor data and returns it in JSON format.
+
+![alt text](https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/code_example_json.png "Flask call json")
 <hr>
 
 ## May
@@ -147,5 +154,9 @@ The system is now more or less finished, so now the group has turned to document
 ![alt text][Web Dashboard]
 
 [Web Dashboard]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Skjermbilde%202019-05-05%20kl.%2013.33.25.png "Web Dashboard"
+
+We have also implemented dummy APIs to the camera and sensor module in order for non-rasbian OS to be able to run the dashboard. This is done at import. If the import of the proper APIs fail, the program imports the dummy APIs. These APIs returns bogus data, just to imitate the program.
+
+![alt text]( https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/code_example_import.png "Importing APIs")
 
 <hr>
