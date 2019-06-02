@@ -1,6 +1,6 @@
 # Welcome to the CabinHAT wiki!
 
-Here you can find more information about our project, as well as detailed information about what we have developed so far. 
+Here you can find more information about our project, as well as detailed description of the entire development process. 
 
 #### [Development](https://github.com/Espen84/CabinHAT/wiki/Developement)
 
