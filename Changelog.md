@@ -6,8 +6,7 @@
 
 ## January
 
-#### The group decided to develop an indoor weatherstation, made to monitor the indoor climate of cabins.
-
+### Added
 <ul>
 <li>Decided on what to develop</li>
 <li>Established our systems requirements</li>
