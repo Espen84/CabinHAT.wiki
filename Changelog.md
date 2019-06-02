@@ -21,8 +21,6 @@
 
 ### Added
 <ul>
-<li>Looking into different open source technologies that can be used to develop our product</li>
-<li>The group decides to use Node-Red with a MySQL database</li>
 <li>A working Node-Red flow, which can represent a prototype of our product</li>
 <li>A Node-Red Dashboard with gauges, displaying weather data</li>
 </ul>
@@ -40,7 +38,6 @@
 ### Changed
 <ul>
 <li>Tweeked the Node-Red flows, to be connected to IBM Cloudant</li>
-
 </ul>
 
 <hr>
