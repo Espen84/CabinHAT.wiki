@@ -8,13 +8,13 @@
 
 #### The group decided to develop an indoor weatherstation, made to monitor the indoor climate of cabins.
 
-<li>
-<ul>Decided on what to develop</ul>
-<ul>Established our systems requirements</ul>
-<ul>Developed user stories</ul>
-<ul>Prioritized the user stories according to the MoSCoW-model</ul>
-<ul>Developed a white paper, describing our envisioned product</ul>
-</li>
+<ul>
+<li>Decided on what to develop</li>
+<li>Established our systems requirements</li>
+<li>Developed user stories</li>
+<li>Prioritized the user stories according to the MoSCoW-model</li>
+<li>Developed a white paper, describing our envisioned product</li>
+</ul>
 
 #### User Stories
 1. In order to know whether I need to adjust the heating, as a cabin owner I want a solution that helps me make a decision. 
