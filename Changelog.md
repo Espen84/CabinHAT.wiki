@@ -8,11 +8,10 @@
 
 ### Added
 <ul>
-<li>Decided on what to develop</li>
-<li>Established systems requirements</li>
-<li>Developed user stories</li>
+<li>Project owner's systems requirements</li>
+<li>User stories based on the requirements</li>
 <li>Prioritized the user stories according to the MoSCoW-model</li>
-<li>Developed a white paper, describing our envisioned product</li>
+<li>A white paper, describing our envisioned product</li>
 </ul>
 
 
