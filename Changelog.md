@@ -1,6 +1,6 @@
 # Changelog 
 
-### The changelog will contain changes month by month.
+### The changelog will contain a summary of the changes, month by month
 
 <hr>
 
@@ -8,14 +8,13 @@
 
 #### The group decided to develop an indoor weatherstation, made to monitor the indoor climate of cabins.
 
-#### Product owner requirements
-Picture of weather conditions (Undecided interval)
-Showing temperature
-Showing humidity
-History of weather data
-Possibility of connecting several sensors 
-The solution should be web-based 
-Easy to use and set-up
+<li>
+<ul>Decided on what to develop</ul>
+<ul>Established our systems requirements</ul>
+<ul>Developed user stories</ul>
+<ul>Prioritized the user stories according to the MoSCoW-model</ul>
+<ul>Developed a white paper, describing our envisioned product</ul>
+</li>
 
 #### User Stories
 1. In order to know whether I need to adjust the heating, as a cabin owner I want a solution that helps me make a decision. 
