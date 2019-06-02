@@ -9,7 +9,7 @@
 ### Added
 <ul>
 <li>Decided on what to develop</li>
-<li>Established our systems requirements</li>
+<li>Established systems requirements</li>
 <li>Developed user stories</li>
 <li>Prioritized the user stories according to the MoSCoW-model</li>
 <li>Developed a white paper, describing our envisioned product</li>
@@ -44,50 +44,45 @@ Could have:
 
 ## February
 
+### Added
 <ul>
 <li>Looking into different open source technologies that can be used to develop our product</li>
 <li>The group decides to use Node-Red with a MySQL database</li>
-<li>Working on developing a Node-Red flow, which can represent a prototype of our product</li>
-<li></li>
+<li>A working Node-Red flow, which can represent a prototype of our product</li>
+<li>A Node-Red Dashboard with gauges, displaying weather data</li>
 </ul>
-The group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
-
-This is what the Node-RED Dashboard looked like. 
-
-![alt text][NodeRedProto]
-
-[NodeRedProto]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Front.png "Node-RED prototype 1"
-
-For the prototype, the flow in Node-RED looked like this.
-
-![alt text][Node red flow chart]
-
-[Node red flow chart]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/node%20red%20flow.png "Node red flow chart"
 
 <hr>
 
 ## March
 
-
+### Added
 <ul>
-<li>Trying to connect IBM Cloudant to the Node-Red flows, as an alternative to MySQL</li>
+<li>Cloudant node in the Node-Red flow</li>
 <li></li>
 </ul>
-Connecting to Cloudant.
 
-![alt text][Cloudant Flow]
+### Changed
+<ul>
+<li>Tweeked the Node-Red flows, to be connected to IBM Cloudant</li>
 
-[Cloudant Flow]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/cloudant%20flow.PNG "Cloudant Flow"
-
-Some testing was done to se if insterting data in the database worked as intended, which it did. 
-
-![alt text][Cloudant test]
-
-[Cloudant test]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/CloudantTest.PNG "Cloudant test"
+</ul>
 
 <hr>
 
 ## April
+
+### Added
+<ul>
+<li></li>
+</ul>
+
+### Changed
+
+<ul>
+<li>Moved from Node-Red to the Flask framework</li>
+<li>Moved from MySQL/Cloudant over to SQLite</li>
+</ul>
 
 The group have now moved over to the [Flask](http://flask.pocoo.org/) web framework, together with an [SQLite](https://www.sqlite.org/about.html) database. CabinHAT now consists of three (four with frontend) main components: Flask backend, SQLite DB and a vanilla Python program for recording the sensor data to the database. Read more [here](https://github.com/Espen84/CabinHAT/blob/master/SYSARCH-CODE-REQUIREMENTS.md).
 This month primarily went into developing the web application.
@@ -96,10 +91,9 @@ This month primarily went into developing the web application.
 
 ## May
 
-The web application is now finished. We are now working on documenting the project.
+### Added
 
-
-This is what the dashboard looks like:
-![alt text][Flask Dashboard]
-
-[Flask Dashboard]: https://github.com/Espen84/CabinHAT/blob/master/pic/nodeRED/Skjermbilde%202019-05-05%20kl.%2013.33.25.png "Flask Dashboard"
+<ul>
+<li>Finishing touches to the application</li>
+<li>Properly documentation of the project</li>
+</ul>
