@@ -1,4 +1,5 @@
-Welcome to the CabinHAT wiki!
+# Welcome to the CabinHAT wiki!
+
 Here you can find more information about our project, as well as detailed information about what we have developed so far. 
 
 
