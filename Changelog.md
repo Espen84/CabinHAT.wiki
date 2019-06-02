@@ -32,7 +32,6 @@
 ### Added
 <ul>
 <li>Cloudant node in the Node-Red flow</li>
-<li></li>
 </ul>
 
 ### Changed
