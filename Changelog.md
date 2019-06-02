@@ -45,7 +45,12 @@ Could have:
 
 ## February
 
-
+<ul>
+<li>Looking into different open source technologies that can be used to develop our product</li>
+<li>The group decides to use Node-Red with a MySQL database</li>
+<li>Working on developing a Node-Red flow, which can represent a prototype of our product</li>
+<li></li>
+</ul>
 The group developed a working protoype using [Node-RED](https://nodered.org/), in junction with [Node-RED dashboard](https://flows.nodered.org/node/node-red-dashboard), and [MySQL](https://www.mysql.com/) database.
 
 This is what the Node-RED Dashboard looked like. 
@@ -64,6 +69,11 @@ For the prototype, the flow in Node-RED looked like this.
 
 ## March
 
+
+<ul>
+<li>Trying to connect IBM Cloudant to the Node-Red flows, as an alternative to MySQL</li>
+<li></li>
+</ul>
 Connecting to Cloudant.
 
 ![alt text][Cloudant Flow]
